@@ -8,16 +8,22 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
-  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reset.css">
-  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^5/dist/reset.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^5/dist/reveal.css">
   <style>
     .reveal .sourceCode {  /* see #7635 */
       overflow: visible;
     }
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -28,9 +34,8 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
   </style>
-  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/theme/black.css" id="theme">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^5/dist/theme/black.css" id="theme">
   <link rel="stylesheet" href="css/custom.css"/>
 </head>
 <body>
@@ -40,6 +45,7 @@
 <section id="title-slide">
   <h1 class="title">OPS 445: Open System Automation</h1>
   <p class="author">Eric Brauer</p>
+  <p class="date">Winter 2027</p>
 </section>
 
 <section id="overview" class="slide level1">
@@ -127,7 +133,7 @@ assignments combined.</li>
 <ul>
 <li>2 classes of 2 hours each. <strong>You are expected to attend these
 classes</strong></li>
-<li>Lectures will be video lectures, available over Zoom.</li>
+<li>Lectures will be in-person lectures, slides available.</li>
 <li>Second scheduled class will be our tutorial.</li>
 </ul>
 </section>
@@ -411,36 +417,27 @@ data-src="pptimages/chatgpt-is-actually-a-problem-for-developers.png" /></p>
 class="slide level1">
 <h1>Regarding Large Language Models (LLMs) or “AI”</h1>
 <ul>
-<li>LLMs are decent at creating <em>boilerplate code</em> and they will
-often get you <strong>close</strong> to a working solution.</li>
-<li>But in the real world, <a href="https://clocks.brianmoore.com">close
-doesn’t cut it!</a></li>
-<li>LLMs fall apart at other jobs: they can’t understand client needs,
-they fail at systems design and architecture, and don’t understand how
-to interface with proprietary systems.</li>
 <li>LLMs are a fine resource for <em>experienced devs</em>, because we
 can evaluate and work around the limitations of LLMs.</li>
 <li>Before you can become an experienced dev, you have to be a beginner
 dev. <strong>As a beginner dev, you are competing against LLMs for
 jobs</strong>.</li>
-<li>This course provides you with practice to become a beginner dev, but
-with ability to solve problems (and evaluate solutions) that LLMs get
-wrong. <em>My honest hope is that you will come out of this course with
-the skills to compete against LLMs and to justify your worth to
-employers.</em></li>
+<li>At the end of the day, there needs to be a human who can understand
+code somewhere in the pipeline. <em>My honest hope is that you will come
+out of this course with the skills to compete against LLMs and to
+justify your worth to employers.</em></li>
 </ul>
 </section>
 <section id="and-so" class="slide level1">
 <h1>And So</h1>
-<p>I will ask that you <em>not use</em> ChatGPT or similar LLMs during
-the course. Try to solve the problems with your debugger and brain.
+<p>I suggest that you <em>minimize your use</em> of LLMs during the
+course. Try to solve the problems with your debugger and brain.
 <strong>The process is the point!</strong></p>
 <ul>
 <li>It’s much easier to learn programming first, and then learn to
 integrate LLMs into your workflow afterwards.</li>
-<li>LLM solutions are ineligible for points in the assignments and
-tests. You <em>will</em> get zero.</li>
-<li>Code that is out of scope will be given a grade of zero.</li>
+<li>LLM solutions are ineligible for points in the quizzes and
+tests.</li>
 </ul>
 </section>
 <section id="further-reading" class="slide level1">
@@ -522,12 +519,12 @@ Chapter 1 and 2</p>
     </div>
   </div>
 
-  <script src="https://unpkg.com/reveal.js/dist/reveal.js"></script>
+  <script src="https://unpkg.com/reveal.js@^5/dist/reveal.js"></script>
 
   <!-- reveal.js plugins -->
-  <script src="https://unpkg.com/reveal.js/plugin/notes/notes.js"></script>
-  <script src="https://unpkg.com/reveal.js/plugin/search/search.js"></script>
-  <script src="https://unpkg.com/reveal.js/plugin/zoom/zoom.js"></script>
+  <script src="https://unpkg.com/reveal.js@^5/plugin/notes/notes.js"></script>
+  <script src="https://unpkg.com/reveal.js@^5/plugin/search/search.js"></script>
+  <script src="https://unpkg.com/reveal.js@^5/plugin/zoom/zoom.js"></script>
 
   <script>
 
@@ -676,9 +673,9 @@ Chapter 1 and 2</p>
 
         // reveal.js plugins
         plugins: [
-          // RevealNotes,
-          // RevealSearch,
-          // RevealZoom
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
         ]
       });
     </script>
